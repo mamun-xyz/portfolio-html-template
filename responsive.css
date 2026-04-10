@@ -1,0 +1,352 @@
+/*		Default Layout: 992px. 
+		Gutters: 24px.
+		Outer margins: 48px.
+		Leftover space for scrollbars @1024px: 32px.
+-------------------------------------------------------------------------------
+*/
+
+
+
+
+
+.l5 {
+  //top: 324px;
+   //left: 84px;
+    //right: 270px;
+    //bottom: 573px;
+    margin-left: 72vw;
+    margin-top: 2vh;
+   //background: #ffc00e;
+  -webkit-transition-delay: 0.7s;
+  transition-delay: 0.7s;
+  z-index: 11;
+}
+
+
+/*		Tablet Layout: 768px.
+		Gutters: 24px.
+		Outer margins: 28px.
+		Inherits styles from: Default Layout.
+-----------------------------------------------------------------
+cols    1     2      3      4      5      6      7      8
+px      68    160    252    344    436    528    620    712    */
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+.background_img{
+ background-image: url('./img/mamun.png') ;
+ background-color:;
+ height:100vh;
+ background-repeat:no-repeat;
+ background-size:50%;
+ background-position: 75% 80%;
+ opacity:1;
+ background-attachment:;
+ position:relative;
+ z-index: 5;
+
+ }
+
+.my_name{
+
+  margin-top: 55vh;
+    margin-left: 18vw;
+  position: absolute;
+  font-size: 26px;
+  font-weight: bold;
+  color: #FF4500 ;
+  opacity: ;
+}
+
+#con {
+   margin-top: 59vh;
+    margin-left: 18vw;
+  text-align: left;
+  position: absolute;
+}
+  
+#text {
+  display: inline-block;
+  color:  #0c5460 ;
+  border-right: 3px solid #2980b9;
+  font-size: 21px;
+  font-weight: bold;
+  
+} 
+  
+.button { 
+  margin-top: 66vh;
+    margin-left: -30vw;
+    font-size: 12px;
+  
+  }
+  
+.hire_me {
+
+  margin-top: 66vh;
+    margin-left: -12vw;
+    font-size: 12px;
+}
+
+.quarter_circle {
+  display: none;
+} 
+
+.parallelogram {
+  display: none;
+}
+
+.parallelogram_triangle {
+  display: none;
+} 
+.l5 {
+  //top: 324px;
+   //left: 84px;
+    //right: 270px;
+    //bottom: 573px;
+    margin-left: 60vw;
+    margin-top: 2vh;
+   //background: #ffc00e;
+  -webkit-transition-delay: 0.7s;
+  transition-delay: 0.7s;
+  z-index: 11;
+}	
+	
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*		Mobile Layout: 320px.
+		Gutters: 24px.
+		Outer margins: 34px.
+		Inherits styles from: Default Layout.
+---------------------------------------------
+cols    1     2      3
+px      68    160    252    */
+
+@media only screen and (min-width: 481px) and (max-width: 767px) {
+	
+.background_img{
+ background-image: url('./img/mamun.png') ;
+ background-color:;
+ height:100vh;
+ background-repeat:no-repeat;
+ background-size:60%;
+ background-position: 75% 80%;
+ opacity:1;
+ background-attachment:;
+ position:relative;
+ z-index: 5;
+
+ }
+
+.my_name{
+
+  margin-top: 55vh;
+    margin-left: 18vw;
+  position: absolute;
+  font-size: 26px;
+  font-weight: bold;
+  color:  #FF4500;
+  opacity: ;
+}
+
+#con {
+   margin-top: 59vh;
+    margin-left: 18vw;
+  text-align: left;
+  position: absolute;
+}
+  
+#text {
+  display: inline-block;
+  color:  #FF4500 ;
+  border-right: 3px solid #2980b9;
+  font-size: 21px;
+  font-weight: bold;
+  
+} 
+  
+.button { 
+  margin-top: 66vh;
+    margin-left: -30vw;
+    font-size: 12px;
+  
+  }
+  
+.hire_me {
+
+  margin-top: 66vh;
+    margin-left: 0vw;
+    font-size: 12px;
+}
+
+.quarter_circle {
+  display: none;
+} 
+
+.parallelogram {
+  display: none;
+}
+
+.parallelogram_triangle {
+  display: none;
+} 
+	
+.l5 {
+  //top: 324px;
+   //left: 84px;
+    //right: 270px;
+    //bottom: 573px;
+    margin-left: 6vw;
+    margin-top: 2vh;
+   //background: #ffc00e;
+  -webkit-transition-delay: 0.7s;
+  transition-delay: 0.7s;
+  z-index: 11;
+}	
+	
+	
+	
+	
+	
+	
+	
+	
+}
+
+
+
+
+
+
+
+
+
+
+/*		Wide Mobile Layout: 480px.
+		Gutters: 24px.
+		Outer margins: 22px.
+		Inherits styles from: Default Layout, Mobile Layout.
+------------------------------------------------------------
+cols    1     2      3      4      5
+px      68    160    252    344    436    */
+
+@media only screen and (max-width: 480px)  {
+	
+.background_img{
+ background-image: url('./img/mamun.png') ;
+ background-color:;
+ height:100vh;
+ background-repeat:no-repeat;
+ background-size:110%;
+ background-position: 75% 76%;
+ opacity:1;
+ background-attachment:;
+ position:relative;
+ z-index: 5;
+ 
+} 
+
+
+.my_name{
+
+  margin-top: 55vh;
+    margin-left: 15vw;
+  position: absolute;
+  font-size: 26px;
+  font-weight: bold;
+  color:  #FF4500;
+  opacity: ;
+}
+
+#con {
+   margin-top: 59vh;
+    margin-left: 15vw;
+  text-align: left;
+  position: absolute;
+}
+  
+#text {
+  display: inline-block;
+  color:  #FF4500 ;
+  border-right: 3px solid #2980b9;
+  font-size: 20px;
+  font-weight: bold;
+  
+} 
+  
+.button { 
+  margin-top: 67vh;
+    margin-left: -35vw;
+    font-size: 12px;
+  
+  }
+  
+.hire_me {
+
+  margin-top: 67vh;
+    margin-left: 8vw;
+    font-size: 12px;
+}
+
+.quarter_circle {
+  display: none;
+} 
+
+.parallelogram {
+  display: none;
+}
+
+.parallelogram_triangle {
+  display: none;
+} 
+.l5 {
+  //top: 324px;
+   //left: 84px;
+    //right: 270px;
+    //bottom: 573px;
+    margin-left: 3vw;
+    margin-top: 2vh;
+   //background: #ffc00e;
+  -webkit-transition-delay: 0.7s;
+  transition-delay: 0.7s;
+  z-index: 11;
+}
+	
+}
+
+
+
+
+
+/*	Retina media query.
+	Overrides styles for devices with a 
+	device-pixel-ratio of 2+, such as iPhone 4.
+-----------------------------------------------    */
+
+@media 
+	only screen and (-webkit-min-device-pixel-ratio: 2),
+	only screen and (min-device-pixel-ratio: 2) {
+	
+
+	
+	
+	
+	
+	
+
+	
+	
+	
+	
+}
